@@ -1,0 +1,12 @@
+{
+  "name": "boardgame-studio",
+  "description": "Skills for making board games with Boardgame Studio",
+  "owner": { "name": "Boardgame Studio" },
+  "plugins": [
+    {
+      "name": "boardgame-studio",
+      "source": "./plugins/boardgame-studio",
+      "description": "Go from an idea to a board game that you can play, and improve its rules, bots, table and balance."
+    }
+  ]
+}
