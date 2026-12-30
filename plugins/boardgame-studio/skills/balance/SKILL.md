@@ -23,10 +23,10 @@ pnpm exec bgs simulate --matches 1000 --bots <id>,Random
 - `--seed <text>` gives the same matches again. To compare two versions of a rule, use the same seed and the same bots.
 - It ends with the code 1 when a match failed. Then repair that first: the other numbers do not count.
 
-It prints a summary, and the path of a report. The whole report is long, because it has a row for each match. This shows the seats, the bots, and the averages of all numbers, also those of the game itself. It takes several reports, to compare them, or their folder:
+It prints a summary, and the path of a report. The whole report is long, because it has a row for each match. This shows the seats, the bots, and the averages of all numbers, also those of the game itself. It takes several reports, to compare them, or their folder. The script is in the folder of this skill:
 
 ```sh
-node "${CLAUDE_SKILL_DIR}/scripts/summary.mjs" "<report>.json" "<other report>.json"
+node "<folder of this skill>/scripts/summary.mjs" "<report>.json" "<other report>.json"
 ```
 
 The Studio shows the same report with charts, on the page Simulation Lab.

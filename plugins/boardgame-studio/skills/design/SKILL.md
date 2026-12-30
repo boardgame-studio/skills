@@ -45,4 +45,4 @@ Check it before you show it: can the deck run out? Can a player have no legal mo
 
 ## Next
 
-With an approved design, `/boardgame-studio:new-game` goes on with the rules and a table. In a chat without a project, tell them to save the page as `docs/DESIGN.md` in the folder of their game, and to go on in Claude Code.
+With an approved design, the skill `new-game` goes on with the rules and a table. In a chat without a project, tell them to save the page as `docs/DESIGN.md` in the folder of their game, and to go on there with a coding agent, such as Claude Code, Codex or Cursor.

@@ -1,6 +1,6 @@
 ---
 name: new-game
-description: Leads from an idea to a first board game that can be played, in four steps - the design, the rules with a bot, a table to play on, and a playtest - with the designer deciding after each one. Use it first whenever somebody describes a game that they want to make, wants to make a new game with Boardgame Studio, says "continue my game" in a project that is not finished, or comes from the button Continue in Claude Code of the Studio during a guided start.
+description: Leads from an idea to a first board game that can be played, in four steps - the design, the rules with a bot, a table to play on, and a playtest - with the designer deciding after each one. Use it first whenever somebody describes a game that they want to make, wants to make a new game with Boardgame Studio, says "continue my game" in a project that is not finished, or comes from the Studio during a guided start, to go on with their own coding agent.
 license: MIT
 ---
 
