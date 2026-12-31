@@ -1,6 +1,6 @@
 {
   "name": "boardgame-studio",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Go from an idea to a board game that you can play, and improve its rules, bots, table and balance.",
   "author": { "name": "Boardgame Studio" },
   "homepage": "https://github.com/boardgame-studio/core",

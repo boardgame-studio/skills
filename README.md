@@ -4,13 +4,16 @@ Make a board game with your own coding agent. These skills teach it how games fo
 
 They are plain Markdown in the open format of [Agent Skills](https://agentskills.io), and belong to no model and no program. They are in development, like the Studio.
 
-| Skill      | What it does                                                        |
-| ---------- | ------------------------------------------------------------------- |
-| `new-game` | Leads from an idea to a first game that you can play, in four steps |
-| `design`   | Turns an idea, or your own rules, into one page that you approve    |
-| `rules`    | Writes and changes the rules, the bots and their tests              |
-| `table`    | Makes what the players see and use                                  |
-| `balance`  | Lets bots play many matches, and says what the numbers mean         |
+| Skill      | What it does                                                            |
+| ---------- | ----------------------------------------------------------------------- |
+| `new-game` | Leads from an idea to a first game that you can play, in four steps     |
+| `design`   | Turns an idea, or your own rules, into one page that you approve        |
+| `rules`    | Writes and changes the rules, the bots and their tests                  |
+| `table`    | Makes what the players see and use                                      |
+| `balance`  | Lets bots play many matches, and says what the numbers mean             |
+| `iterate`  | Improves the balance in rounds, each with its own build and simulations |
+
+The skills are for every game. They say how to work, and never how a game should be: ideas, numbers and words of one game belong in the design of that game.
 
 ## In any coding agent
 

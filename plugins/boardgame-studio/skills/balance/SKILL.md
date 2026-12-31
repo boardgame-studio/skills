@@ -31,6 +31,18 @@ node "<folder of this skill>/scripts/summary.mjs" "<report>.json" "<other report
 
 The Studio shows the same report with charts, on the page Simulation Lab.
 
+## What winners do
+
+A second program finds out which choices go together with winning, and which ones are rare:
+
+```sh
+node "<folder of this skill>/scripts/factors.mjs" "<report>.json"
+```
+
+It works with every game, and needs no metrics: it plays the matches of the report again, with the build beside it, and counts what the events say about each player. So it sees only what the events tell. `wins` is 1.00 when a choice goes with as many wins as luck gives, and `sure` says from about 3 on that it is hardly luck. The names in the list are those of the events and their fields in this game. Read `core/src/rules` for what they mean. `--only <text>` shows some of the rows.
+
+What never happened has no row, so compare the list with what the rules offer. In a game that all win or lose together, it says nothing about winning.
+
 ## Read it
 
 - **Say how many matches it had, and the range,** and not only the middle. With 200 matches, 55% can still be a fair game. With 1,000 it is about 3 points to each side. If a decision depends on less than that, play more.
@@ -40,7 +52,7 @@ The Studio shows the same report with charts, on the page Simulation Lab.
 
 ## Then the design
 
-Name what you found, what it means for the players, and one or two small changes that could help. The designer chooses. Change one thing at a time, and run the same experiment again. The skill `rules` says how to change rules.
+Name what you found, what it means for the players, and one or two small changes that could help. The designer chooses. Change one thing at a time, and run the same experiment again. For several rounds of that, follow the skill `iterate`. The skill `rules` says how to change rules.
 
 For a number that the report does not have, such as gold or rounds, add a metric in `core/src/metrics`. The guide `node_modules/@boardgame-studio/studio-cli/guides/GAME_SDK.md` explains it.
 
