@@ -10,7 +10,9 @@ license: MIT
 
 The guides come with the game, in the version that it uses:
 
-- `node_modules/@boardgame-studio/studio-cli/guides/GAME_SDK.md`: rules, options, bots, metrics, tutorials and tests. Read it before you write rules for the first time in a conversation, and do not work from memory. The packages are young, and change often.
+- `node_modules/@boardgame-studio/studio-cli/guides/GAME_SDK.md`: rules and options. Read it before you write rules for the first time in a conversation, and do not work from memory. The packages are young, and change often.
+- `…/guides/BOTS.md`, `METRICS.md`, `TEACHING.md` and `TESTING.md`: each about its part. When they are missing, `GAME_SDK.md` has all of it.
+- `…/guides/GAME_FOLDER.md`: `game.json`, and the place of each part.
 - `…/guides/PLUGINS.md`: packages with parts for games, such as playing cards.
 
 In a repository with several games, `node_modules` can be in a folder above. When the guides are missing, the packages are older: read https://github.com/boardgame-studio/core/tree/main/docs, and trust the types in `node_modules/@boardgame-studio/sdk` where they differ.

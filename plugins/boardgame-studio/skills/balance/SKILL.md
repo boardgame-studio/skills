@@ -54,6 +54,6 @@ What never happened has no row, so compare the list with what the rules offer. I
 
 Name what you found, what it means for the players, and one or two small changes that could help. The designer chooses. Change one thing at a time, and run the same experiment again. For several rounds of that, follow the skill `iterate`. The skill `rules` says how to change rules.
 
-For a number that the report does not have, such as gold or rounds, add a metric in `core/src/metrics`. The guide `node_modules/@boardgame-studio/studio-cli/guides/GAME_SDK.md` explains it.
+For a number that the report does not have, such as gold or rounds, add a metric in `core/src/metrics`. The guide `node_modules/@boardgame-studio/studio-cli/guides/METRICS.md` explains it, or `GAME_SDK.md` there in older packages.
 
 `--upload` and `bgs upload` send a report to the platform. Use them only when the designer asks for that.
